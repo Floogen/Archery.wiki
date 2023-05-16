@@ -19,6 +19,7 @@
   * [Creating a recipe][recipe]
   * [Using an ammo filter][filter]
   * [Playing sounds][sound]
+  * [Random Values][range_range]
   * [Conditions][conditions]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
@@ -37,6 +38,7 @@
 [filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
 [light]: https://github.com/Floogen/Archery/wiki/Light-Property
 [sound]: https://github.com/Floogen/Archery/wiki/Sound-Property
+[random_range]: https://github.com/Floogen/Archery/wiki/Random-Range-Property
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
