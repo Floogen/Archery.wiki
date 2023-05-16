@@ -12,10 +12,12 @@ Archery content packs are compatible with other Archery packs, meaning you can h
     a. Optionally create a `i18n` folder under the parent folder to host the mod's [translations](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Translation).
 2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Optionally create a `Weapons` folder, add it under the content pack's main folder.
+
     a. Create a sub-folder under `Weapons` with the name of the weapon.
     b. Create a `weapon.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/Archery/wiki/Weapon-Properties).
     c. Create a `weapon.png` under the same sub-folder
 4. Optionally create a `Ammo` folder, add it under the content pack's main folder.
+
     a. Create a sub-folder under `Ammo` with the name of the ammo.
     b. Create a `ammo.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/Archery/wiki/Ammo-Properties).
     c. Create a `ammo.png` under the same sub-folder
