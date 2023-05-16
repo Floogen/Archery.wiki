@@ -18,7 +18,7 @@ Archery content packs are compatible with other Archery packs, meaning you can h
     b. Create a `weapon.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/Archery/wiki/Weapon-Properties).
 
     c. Create a `weapon.png` under the same sub-folder
-4. Optionally create a `Ammo` folder, add it under the content pack's main folder.
+4. Optionally create an `Ammo` folder, add it under the content pack's main folder.
 
     a. Create a sub-folder under `Ammo` with the name of the ammo.
 
