@@ -33,7 +33,7 @@ It is highly recommended to utilize the [SMAPI command](https://github.com/Floog
 # Structure
 An **Archery** content pack consists of the following structure:
 ```
-[SF] Example Pack
+[Archery] Example Pack
 ├── manifest.json
 │
 ├── i18n
@@ -189,6 +189,164 @@ The corresponding `weapon.png`
 
 See the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons) for references on how to create your weapons.
 
+
+&nbsp;
+# Creating Ammo
+
+### The folder structure
+You will first need to create a `Ammo` folder underneath your main content pack folder.
+
+After creating the `Ammo` folder you will want to create a sub-folder **for every ammo** you want to add, like so:
+```
+.
+└── Ammo
+    ├── Basic Bow
+    │
+    └── Basic Crossbow
+```
+
+You can also have sub-folders under the `Ammo` folder for organizing, like so:
+```
+.
+└── Ammo
+    ├── Bows
+    │   ├── Basic Bow
+    │   └── Magic Bow
+    │
+    └── Crossbows
+        └── Basic Crossbow
+```
+
+&nbsp;
+## Adding the Ammo
+To add a ammo to your content pack, the framework requires a `ammo.json` under each sub-folder of `Ammo`.
+
+For example: 
+```
+.
+└── Ammo
+    ├── Basic Bow
+    │   ├── ammo.json
+    │   └── ammo.png
+    │
+    └── Basic Crossbow
+        ├── ammo.json
+        └── ammo.png
+```
+
+The file `ammo.json` determines the appearance and behavior for the ammo.
+
+An overview of the primary properties for `ammo.json`:
+
+Property |  | Description | Default
+------------ | ------------- | ------------- | -------------
+`Type` | **Required** | The type of the ammo, which determines what weapon can use it.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Ammo-Types). | `N/A`
+`DisplayName` | **Optional** | The name to display, which supports translations<br/>If not given, the framework will use the `Name` property instead. | `N/A`
+`Name` | **Required** | Internal name of the item. Must be unique within the content pack. | `N/A`
+`Description` | **Optional** | The description shown upon hovering over the item. Supports translations. | `N/A`
+`Icon` | **Required** | The icon settings to use when drawing the item in the menu. | `N/A`
+`DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
+`DamageRange` | **Required** | The min and max damage range for the bow. | `N/A`
+
+[See the Ammo Properties page](https://github.com/Floogen/Archery/wiki/Ammo-Properties) for details on all the available properties.
+
+
+### Basic JSON example
+This is a simple `ammo.json`, which adds a basic bow.
+
+```jsonc
+{
+  "Type": "Arrow",
+  "Name": "Basic Arrow",
+  "Description": "A basic arrow made of wood with stone tips.",
+
+  "BreakChance": 0.9,
+  "Damage": 3,
+
+  "Icon": {
+    "Source": {
+      "X": 0,
+      "Y": 0,
+      "Width": 16,
+      "Height": 16
+    }
+  },
+
+  "ProjectileSprite": {
+    "Source": {
+      "X": 20,
+      "Y": 7,
+      "Width": 8,
+      "Height": 1
+    }
+  },
+  "CollisionBox": {
+    "X": 0,
+    "Y": 0,
+    "Width": 4,
+    "Height": 4
+  },
+
+  "Tail": {
+    "Source": {
+      "X": 7,
+      "Y": 18,
+      "Width": 1,
+      "Height": 1
+    },
+    "Offset": {
+      "X": 10,
+      "Y": 1
+    },
+    "Amount": 8,
+    "SpawnIntervalInMilliseconds": 40,
+    "ScaleStep": 0.01,
+    "SpacingStep": 0.25
+  },
+  "Debris": {
+    "Source": {
+      "X": 0,
+      "Y": 0,
+      "Width": 16,
+      "Height": 16
+    },
+    "Amount": 6
+  },
+
+  "DirectionalSprites": {
+    "Sideways": [
+      {
+        "Source": {
+          "X": 20,
+          "Y": 7,
+          "Width": 8,
+          "Height": 1
+        }
+      }
+    ],
+    "Down": [
+      {
+        "Source": {
+          "X": 0,
+          "Y": 16,
+          "Width": 16,
+          "Height": 16
+        }
+      }
+    ]
+  }
+}
+
+```
+
+The `DirectionalSprites` property determines what sprite to draw when using ("charging") the weapon, based on the player's current direction.
+
+### Basic sprite example
+The corresponding `ammo.png`
+
+![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Bow/ammo.png)
+
+See the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo) for references on how to create your projectiles.
 
 ***
 
