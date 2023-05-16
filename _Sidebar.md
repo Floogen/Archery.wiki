@@ -25,7 +25,7 @@
   * [Using an ammo filter][filter]
   * [Playing sounds][sound]
   * [Generating random values][random_range]
-  * [Conditions][conditions]
+  * [Using conditions][conditions]
   * [Working with collisions][collision]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
