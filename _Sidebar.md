@@ -16,6 +16,8 @@
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
   * [Using a ammo filter][filter]
+  * [Using sounds][sound]
+  * [Using lights][light]
   * [Conditions][conditions]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
@@ -32,6 +34,8 @@
 [shop]: https://github.com/Floogen/Archery/wiki/Shop-Property
 [recipe]: https://github.com/Floogen/Archery/wiki/Recipe-Property
 [filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
+[light]: https://github.com/Floogen/Archery/wiki/Light-Property
+[sounds]: https://github.com/Floogen/Archery/wiki/Sound-Property
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
