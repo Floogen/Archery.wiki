@@ -19,7 +19,7 @@
   * [Creating a recipe][recipe]
   * [Using an ammo filter][filter]
   * [Playing sounds][sound]
-  * [Random Values][range_range]
+  * [Random Values][random_range]
   * [Conditions][conditions]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
