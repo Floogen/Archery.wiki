@@ -35,7 +35,7 @@
 [recipe]: https://github.com/Floogen/Archery/wiki/Recipe-Property
 [filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
 [light]: https://github.com/Floogen/Archery/wiki/Light-Property
-[sounds]: https://github.com/Floogen/Archery/wiki/Sound-Property
+[sound]: https://github.com/Floogen/Archery/wiki/Sound-Property
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
