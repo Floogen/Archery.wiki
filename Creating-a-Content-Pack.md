@@ -56,3 +56,25 @@ An **Archery** content pack consists of the following structure:
 ```
 
 If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
+
+&nbsp;
+# First Steps
+The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[Archery] Example Pack`.
+
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/SolidFoundations/blob/development/SolidFoundations/Examples/%5BSF%5D%20Example%20Pack/manifest.json) as a reference.
+
+For example:
+```
+[Archery] Example Pack
+└──  manifest.json
+```
+<br/><br/>
+It is important to note that the `manifest.json` file must contain the following for it to be a content pack by Archery:
+```json
+"ContentPackFor": {
+    "UniqueID": "PeacefulEnd.Archery",
+    "MinimumVersion": "USE.LATEST.VERSION"
+}
+```
+
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Archery [found here](https://github.com/Floogen/Archery/blob/development/Archery/Archery.csproj#L3).
