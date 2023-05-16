@@ -199,9 +199,9 @@ After creating the `Ammo` folder you will want to create a sub-folder **for ever
 ```
 .
 └── Ammo
-    ├── Basic Bow
+    ├── Basic Arrow
     │
-    └── Basic Crossbow
+    └── Basic Bolt
 ```
 
 You can also have sub-folders under the `Ammo` folder for organizing, like so:
@@ -209,11 +209,10 @@ You can also have sub-folders under the `Ammo` folder for organizing, like so:
 .
 └── Ammo
     ├── Bows
-    │   ├── Basic Bow
-    │   └── Magic Bow
+    │   └── Basic Arrow
     │
     └── Crossbows
-        └── Basic Crossbow
+        └── Basic Bolt
 ```
 
 &nbsp;
@@ -224,11 +223,11 @@ For example:
 ```
 .
 └── Ammo
-    ├── Basic Bow
+    ├── Basic Arrow
     │   ├── ammo.json
     │   └── ammo.png
     │
-    └── Basic Crossbow
+    └── Basic Bolt
         ├── ammo.json
         └── ammo.png
 ```
