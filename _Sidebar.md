@@ -16,7 +16,7 @@
 * Detailed Pages
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
-  * [Using a ammo filter][filter]
+  * [Using an ammo filter][filter]
   * [Using sounds][sound]
   * [Conditions][conditions]
 
