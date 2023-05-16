@@ -13,6 +13,7 @@
 * Sprites
   * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
+  * [Conditional Sprites][conditional_sprites]
 * Detailed Pages
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
@@ -40,3 +41,4 @@
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
+[conditional_sprites]: https://github.com/Floogen/Archery/wiki/Conditional-Sprites
