@@ -6,6 +6,7 @@
 * Weapons
   * [Properties][weapon_properties]
   * [Types][weapon_types]
+  * [Special Attacks][special_attack]
 * Ammo
   * [Properties][ammo_properties]
   * [Types][ammo_types]
@@ -50,6 +51,7 @@
 [random_range]: https://github.com/Floogen/Archery/wiki/Random-Range
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 [collision]: https://github.com/Floogen/Archery/wiki/Using-CollisionBox
+[special_attack]: https://github.com/Floogen/Archery/wiki/Special-Attack-Property
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
