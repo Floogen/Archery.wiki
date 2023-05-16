@@ -12,7 +12,7 @@
 * Detailed Pages
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
-  * [Ammo Filter][filter]
+  * [Using a ammo filter][filter]
   * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
 
