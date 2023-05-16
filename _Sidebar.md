@@ -3,7 +3,6 @@
   * [Pack Structure][pack_file_structure]
   * [Creating Weapons][creating_weapons]
   * [Creating Ammo][creating_ammo]
-
 * Weapons
   * [Properties][weapon_properties]
 
