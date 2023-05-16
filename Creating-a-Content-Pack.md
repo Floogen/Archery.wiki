@@ -180,4 +180,4 @@ This is a simple `weapon.json`, which adds a basic bow.
 }
 ```
 
-The `DirectionalSprites` property determines what sprite to draw when using ("charging") the weapon.
+The `DirectionalSprites` property determines what sprite to draw when using ("charging") the weapon, based on the player's current direction. The value has been omitted in the above example due to its length, but a detailed example can be [found here](https://github.com/Floogen/Archery/wiki/Directional-Sprites).
