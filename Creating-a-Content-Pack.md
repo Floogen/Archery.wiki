@@ -189,7 +189,6 @@ The corresponding `weapon.png`
 
 See the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons) for references on how to create your weapons.
 
-
 &nbsp;
 # Creating Ammo
 
@@ -344,7 +343,7 @@ The `DirectionalSprites` property determines what sprite to draw when using ("ch
 ### Basic sprite example
 The corresponding `ammo.png`
 
-![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Bow/ammo.png)
+![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Arrow/ammo.png)
 
 See the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo) for references on how to create your projectiles.
 
