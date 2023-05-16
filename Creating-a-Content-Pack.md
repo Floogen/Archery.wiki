@@ -2,6 +2,7 @@ A content pack for **Archery** allows mod authors to create custom range weapons
 * Completely customizable weapons and projectiles (damage, speed, visuals, etc.)
 * Dynamic, animation-supported textures with optional conditions
 * Custom material cost and recipe unlock conditions
+* Ability to add custom weapons, ammo and recipes to any vanilla or modded shop
 * Custom special attacks (for weapons) and enchantments (for ammo) via the API
 
 Archery content packs are compatible with other Archery packs, meaning you can have as many custom weapons as you would like!
