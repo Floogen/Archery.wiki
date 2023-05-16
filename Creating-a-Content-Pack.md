@@ -4,7 +4,7 @@
 * Custom material cost and recipe unlock conditions
 * Custom special attacks (for weapons) and enchantments (for ammo) via the API
 
-Archery content packs are compatible with other Archery packs, meaning you can have as many custom buildings as you would like!
+Archery content packs are compatible with other Archery packs, meaning you can have as many custom weapons as you would like!
 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
