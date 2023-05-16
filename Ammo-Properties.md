@@ -10,7 +10,7 @@ Property |  | Description | Default
 `ConditionalProjectileSprites` | Optional | A list of conditional sprites to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Conditional-Sprites). | `N/A`
 `Damage` | **Required** | The damage to increase the bow's max hit by. | `N/A`
 `CriticalChance` | Optional | The chance that the projectile will be a critical hit.<br/>This is added to the weapon's `CriticalChance` property. | `0.0`
-`CriticalDamageMultiplier` | Optional | The amount to increase the damage by if it is a critical hit.<br/>This is added to the weapon's `CriticalChance` CriticalDamageMultiplier. | `1.0`
+`CriticalDamageMultiplier` | Optional | The amount to increase the damage by if it is a critical hit.<br/>This is added to the weapon's `CriticalDamageMultiplier`. | `1.0`
 `BreakChance` | Optional | The chance that the projectile will break upon impact with a monster.<br/>If the projectile does not break, it will drop its item form on the ground. | `1.0`
 `MaxTravelDistance` | Optional | The max distance in pixels that the projectile will travel.<br/>Using `-1` will make the projectile fly until it impacts a barrier or monster. | `-1`
 `Debris` | Optional | The settings used to create debris upon impact of the projectile.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Debris-Property). | `N/A`
