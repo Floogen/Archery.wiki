@@ -10,6 +10,7 @@
   * [Properties][ammo_properties]
   * [Types][ammo_types]
   * [Debris][debris]
+  * [Enchantment][enchantment]
   * [Explosion][explosion]
   * [Light][light]
   * [Trail][trail]
@@ -43,6 +44,7 @@
 [light]: https://github.com/Floogen/Archery/wiki/Light-Property
 [debris]: https://github.com/Floogen/Archery/wiki/Debris-Property
 [trail]: https://github.com/Floogen/Archery/wiki/Trail-Property
+[enchantment]: https://github.com/Floogen/Archery/wiki/Enchantment-Property
 [explosion]: https://github.com/Floogen/Archery/wiki/Explosion-Property
 [sound]: https://github.com/Floogen/Archery/wiki/Sound-Property
 [random_range]: https://github.com/Floogen/Archery/wiki/Random-Range
