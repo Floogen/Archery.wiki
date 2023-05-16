@@ -185,7 +185,7 @@ The `DirectionalSprites` property determines what sprite to draw when using ("ch
 ### Basic building example
 The corresponding `weapon.png`
 
-![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Basic%Bow/weapon.png)
+![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Basic%20Bow/weapon.png)
 
 See the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons) for references on how to create your weapons.
 
