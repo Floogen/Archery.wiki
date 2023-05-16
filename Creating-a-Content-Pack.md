@@ -136,7 +136,7 @@ Property |  | Description | Default
 `Description` | Optional | The description shown upon hovering over the item. Supports translations. | `N/A`
 `Icon` | **Required** | The icon settings to use when drawing the item in the menu. | `N/A`
 `DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
-`DamageRange` | **Required** | The min and max damage range for the bow. | `N/A`
+`DamageRange` | **Required** | The min and max damage range for the bow.<br/>Uses the [random range](https://github.com/Floogen/Archery/wiki/Random-Range) property. | `N/A`
 
 [See the Weapon Properties page](https://github.com/Floogen/Archery/wiki/Weapon-Properties) for details on all the available properties.
 
