@@ -9,9 +9,9 @@
 * Ammo
   * [Properties][ammo_properties]
   * [Types][ammo_types]
-* Sprites
-  * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
+* Shared Properties
+  * [Directional Sprites][directional_sprites]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
 [pack_file_structure]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#structure
