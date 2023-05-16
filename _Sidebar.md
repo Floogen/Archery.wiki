@@ -11,6 +11,7 @@
   * [Types][ammo_types]
   * [Debris][debris]
   * [Light][light]
+  * [Trail][trail]
 * Sprites
   * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
@@ -39,6 +40,7 @@
 [filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
 [light]: https://github.com/Floogen/Archery/wiki/Light-Property
 [debris]: https://github.com/Floogen/Archery/wiki/Debris-Property
+[trail]: https://github.com/Floogen/Archery/wiki/Trail-Property
 [sound]: https://github.com/Floogen/Archery/wiki/Sound-Property
 [random_range]: https://github.com/Floogen/Archery/wiki/Random-Range
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
