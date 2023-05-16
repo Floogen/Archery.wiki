@@ -78,3 +78,64 @@ It is important to note that the `manifest.json` file must contain the following
 ```
 
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Archery [found here](https://github.com/Floogen/Archery/blob/development/Archery/Archery.csproj#L3).
+
+&nbsp;
+# Creating Weapons
+
+### The folder structure
+You will first need to create a `Weapons` folder underneath your main content pack folder.
+
+After creating the `Weapons` folder you will want to create a sub-folder **for every weapon** you want to add, like so:
+```
+.
+└── Weapons
+    ├── Basic Bow
+    │
+    └── Basic Crossbow
+```
+
+You can also have sub-folders under the `Buildings` folder for organizing, like so:
+```
+.
+└── Weapons
+    ├── Bows
+    │   ├── Basic Bow
+    │   └── Magic Bow
+    │
+    └── Crossbows
+        └── Basic Crossbow
+```
+
+&nbsp;
+## Adding the Weapon
+To add a weapon to your content pack, the framework requires a `weapon.json` under each sub-folder of `Weapons`.
+
+For example: 
+```
+.
+└── Buildings
+    ├── Basic Bow
+    │   ├── weapon.json
+    │   └── weapon.png
+    │
+    └── Basic Crossbow
+        ├── weapon.json
+        └── weapon.png
+```
+
+The file `weapon.json` determines the appearance and behavior for the weapon.
+
+An overview of the primary properties for `weapon.json`:
+
+Property |  | Description | Default
+------------ | ------------- | ------------- | -------------
+`Type` | **Required** | The type of the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Weapon-Types). | `N/A`
+`DisplayName` | **Optional** | The name to display, which supports translations<br/>If not given, the framework will use the `Name` property instead. | `N/A`
+`Name` | **Required** | Internal name of the item. Must be unique within the content pack. | `N/A`
+`Description` | **Optional** | The description shown upon hovering over the item. Supports translations. | `N/A`
+`Icon` | **Required** | The icon settings to use when drawing the item in the menu. | `N/A`
+`DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
+`DamageRange` | **Required** | The min and max damage range for the bow. | `N/A`
+
+[See the Weapon Properties page](https://github.com/Floogen/Archery/wiki/Weapon-Properties) for details on all the available properties.
+
