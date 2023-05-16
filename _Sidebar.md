@@ -6,7 +6,7 @@
 * Weapons
   * [Properties][weapon_properties]
   * [Types][weapon_types]
-  * [Special Attacks][special_attack]
+  * [Special Attack][special_attack]
 * Ammo
   * [Properties][ammo_properties]
   * [Types][ammo_types]
