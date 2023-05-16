@@ -16,6 +16,7 @@
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
   * [Using a ammo filter][filter]
+  * [Conditions][conditions]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
 [pack_file_structure]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#structure
@@ -31,5 +32,7 @@
 [shop]: https://github.com/Floogen/Archery/wiki/Shop-Property
 [recipe]: https://github.com/Floogen/Archery/wiki/Recipe-Property
 [filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
+[conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
+
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
