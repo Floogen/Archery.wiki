@@ -1,4 +1,4 @@
-...A content pack for **Archery** allows mod authors to create custom range weapons, ammo and related recipes with the following benefits:
+A content pack for **Archery** allows mod authors to create custom range weapons, ammo and related recipes with the following benefits:
 * Completely customizable weapons and projectiles (damage, speed, visuals, etc.)
 * Dynamic, animation-supported textures with optional conditions
 * Custom material cost and recipe unlock conditions
@@ -181,3 +181,13 @@ This is a simple `weapon.json`, which adds a basic bow.
 ```
 
 The `DirectionalSprites` property determines what sprite to draw when using ("charging") the weapon, based on the player's current direction. The value has been omitted in the above example due to its length, but a detailed example can be [found here](https://github.com/Floogen/Archery/wiki/Directional-Sprites).
+
+### Basic building example
+The corresponding `weapon.png`
+
+![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Basic%Bow/weapon.png)
+
+See the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons) for references on how to create your weapons.
+
+
+***
