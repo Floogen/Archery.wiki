@@ -10,6 +10,9 @@
   * [Properties][ammo_properties]
   * [Types][ammo_types]
 * Detailed Pages
+  * [Adding to a shop][shop]
+  * [Creating a recipe][recipe]
+  * [Ammo Filter][filter]
   * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
 
@@ -24,5 +27,8 @@
 [ammo_properties]: https://github.com/Floogen/Archery/wiki/Ammo-Properties
 [ammo_types]: https://github.com/Floogen/Archery/wiki/Ammo-Types
 
+[shop]: https://github.com/Floogen/Archery/wiki/Shop-Property
+[recipe]: https://github.com/Floogen/Archery/wiki/Recipe-Property
+[filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
