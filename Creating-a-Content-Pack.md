@@ -244,7 +244,8 @@ Property |  | Description | Default
 `Description` | **Optional** | The description shown upon hovering over the item. Supports translations. | `N/A`
 `Icon` | **Required** | The icon settings to use when drawing the item in the menu. | `N/A`
 `DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
-`DamageRange` | **Required** | The min and max damage range for the bow. | `N/A`
+`ProjectileSprite` | **Required** | The sprite to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Projectile-Sprites). | `N/A`
+`Damage` | **Required** | The damage to increase the bow's max hit by. | `N/A`
 
 [See the Ammo Properties page](https://github.com/Floogen/Archery/wiki/Ammo-Properties) for details on all the available properties.
 
