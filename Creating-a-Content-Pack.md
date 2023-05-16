@@ -94,7 +94,7 @@ After creating the `Weapons` folder you will want to create a sub-folder **for e
     └── Basic Crossbow
 ```
 
-You can also have sub-folders under the `Buildings` folder for organizing, like so:
+You can also have sub-folders under the `Weapons` folder for organizing, like so:
 ```
 .
 └── Weapons
@@ -113,7 +113,7 @@ To add a weapon to your content pack, the framework requires a `weapon.json` und
 For example: 
 ```
 .
-└── Buildings
+└── Weapons
     ├── Basic Bow
     │   ├── weapon.json
     │   └── weapon.png
