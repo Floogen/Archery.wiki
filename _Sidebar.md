@@ -16,8 +16,8 @@
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
   * [Using a ammo filter][filter]
+  * [Creating a light with projectiles][light]
   * [Using sounds][sound]
-  * [Using lights][light]
   * [Conditions][conditions]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
