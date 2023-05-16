@@ -9,6 +9,7 @@
 * Ammo
   * [Properties][ammo_properties]
   * [Types][ammo_types]
+  * [Light][light]
 * Sprites
   * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
@@ -16,7 +17,6 @@
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
   * [Using a ammo filter][filter]
-  * [Creating light with projectiles][light]
   * [Using sounds][sound]
   * [Conditions][conditions]
 
