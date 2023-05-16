@@ -38,7 +38,7 @@
 [filter]: https://github.com/Floogen/Archery/wiki/Filter-Property
 [light]: https://github.com/Floogen/Archery/wiki/Light-Property
 [sound]: https://github.com/Floogen/Archery/wiki/Sound-Property
-[random_range]: https://github.com/Floogen/Archery/wiki/Random-Range-Property
+[random_range]: https://github.com/Floogen/Archery/wiki/Random-Range
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
