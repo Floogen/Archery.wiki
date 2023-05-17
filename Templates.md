@@ -1309,7 +1309,7 @@ The following template uses the [Basic Bolt](https://github.com/Floogen/Archery/
 
 Sprite:
 
-![](https://github.com/Floogen/Archery/tree/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Bolt/ammo.png)
+![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Bolt/ammo.png)
 
 Template:
 ```jsonc
