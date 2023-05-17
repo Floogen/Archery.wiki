@@ -12,6 +12,7 @@
 * Weapons
   * [Properties][weapon_properties]
   * [Types][weapon_types]
+  * [Custom Player Arms][player_arms]
   * [Special Attack][special_attack]
 * Ammo
   * [Properties][ammo_properties]
@@ -42,6 +43,7 @@
 
 [weapon_properties]: https://github.com/Floogen/Archery/wiki/Weapon-Properties
 [weapon_types]: https://github.com/Floogen/Archery/wiki/Weapon-Types
+[player_arms]: https://github.com/Floogen/Archery/wiki/Custom-Player-Arms
 
 [ammo_properties]: https://github.com/Floogen/Archery/wiki/Ammo-Properties
 [ammo_types]: https://github.com/Floogen/Archery/wiki/Ammo-Types
