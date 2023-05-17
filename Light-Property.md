@@ -3,7 +3,7 @@
 `Light` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`TextureId` | `false` | Determines which texture the light will use.<br/>[See here for a list of light textures](https://github.com/Floogen/Archery/wiki/Light-Property#light-textures). | `4`
+`TextureId` | `true` | Determines which texture the light will use.<br/>[See here for a list of light textures](https://github.com/Floogen/Archery/wiki/Light-Property#light-textures). | `4`
 `Offset` | `false` | Offsets from the center of the projectile, in pixels.<br/>For example, specifying `8, 4` would offset the light's position by 8 pixels to the right and 4 pixels down. | `0, 0`
 `Color` | `true` | The RGBA color to use for the light. | `N/A`
 `Radius` | `true` | Determines how wide light will be.<br/>This can utilize the [random function](https://github.com/Floogen/Archery/wiki/Random-Function). | `0.0`
