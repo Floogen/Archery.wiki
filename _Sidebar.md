@@ -27,6 +27,11 @@
   * [Generating random values][random_range]
   * [Using conditions][conditions]
   * [Working with collisions][collision]
+* [Templates][templates]
+  * [Bow][bow_template]
+  * [Crossbow][crossbow_template]
+  * [Arrow][arrow_template]
+  * [Bolt][bolt_template]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
 [pack_file_structure]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#structure
@@ -56,3 +61,9 @@
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
 [conditional_sprites]: https://github.com/Floogen/Archery/wiki/Conditional-Sprites
+
+[templates]: https://github.com/Floogen/Archery/wiki/Templates
+[bow_template]: https://github.com/Floogen/Archery/wiki/Templates#bow
+[crossbow_template]: https://github.com/Floogen/Archery/wiki/Templates#crossbow
+[arrow_template]: https://github.com/Floogen/Archery/wiki/Templates#arrow
+[bolt_template]: https://github.com/Floogen/Archery/wiki/Templates#bolt
