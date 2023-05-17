@@ -1,6 +1,6 @@
 `Explosion` is an optional property which generates an explosion after the projectile impacts a monster or barrier.
 
-`Debris` have the following properties:
+`Explosion` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Radius` | `true` | The radius in game tiles that the explosion will expand to. | `0`
