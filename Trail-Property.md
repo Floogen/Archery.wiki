@@ -10,3 +10,59 @@ Property | Required | Description | Default
 `ScaleStep` | `false` | Optional property that determines how much to change the scale for each particle. | `0.0`
 `SpacingStep` | `false` | Optional property that determines how much to spacing to give between each particle. | `0.25`
 `AlphaStep` | `false` | Optional property that determines how much to fade each particle as they are spawned. | `0.1`
+
+
+&nbsp;
+## Example Arrow Using a Trail
+```jsonc
+{
+  "Type": "Arrow",
+  "Name": "Basic Arrow",
+  "Description": "A basic arrow made of wood with stone tips.",
+
+  "BreakChance": 0.9,
+  "Damage": 3,
+
+  "Icon": {
+    "Source": {
+      "X": 0,
+      "Y": 0,
+      "Width": 16,
+      "Height": 16
+    }
+  },
+
+  "ProjectileSprite": {
+    "Source": {
+      "X": 20,
+      "Y": 7,
+      "Width": 8,
+      "Height": 1
+    }
+  },
+  "CollisionBox": {
+    "X": 0,
+    "Y": 0,
+    "Width": 4,
+    "Height": 4
+  },
+
+  "Trail": {
+    "Source": {
+      "X": 7,
+      "Y": 18,
+      "Width": 1,
+      "Height": 1
+    },
+    "Offset": {
+      "X": 10,
+      "Y": 1
+    },
+    "Amount": 8,
+    "SpawnIntervalInMilliseconds": 40,
+    "ScaleStep": 0.01,
+    "SpacingStep": 0.25
+  },
+  ...
+}
+```
