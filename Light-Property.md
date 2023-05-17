@@ -24,6 +24,7 @@ Property | Required | Description | Default
 ## Example Arrow Using a Light
 ```json
 {
+  "Type": "Arrow",
   "Name": "Light Arrow",
   "Description": "...",
 
