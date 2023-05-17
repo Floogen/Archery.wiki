@@ -3,5 +3,5 @@
 `Debris` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Source` | `true` | The rectangle to use as the base sprite from `ammo.png`. | `0 0 0 0`
+`Source` | `true` | The rectangle to use as the sprite from `ammo.png`. | `0 0 0 0`
 `Amount` | `true` | The amount of debris to create after the projectile hits a monster or barrier. | `0`
