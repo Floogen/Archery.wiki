@@ -19,4 +19,5 @@ Property |  | Description | Default
 `StartChargingSound` | Optional | The sound settings to be used upon starting to charge.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
 `FinishChargingSound` | Optional | The sound settings to be used upon fully charging the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
 `FiringSound` | Optional | The sound settings to be used upon firing.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
+`Filter` | Optional | A list of ammo IDs to exclusively accept.<br/>If the ammo is not within this list, it will not be attachable.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Filter-Property). | `N/A`
 `SpecialAttack` | Optional | The special attack settings to be used upon right clicking.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Special-Attack-Property). | `N/A`
