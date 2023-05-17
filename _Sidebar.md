@@ -29,7 +29,7 @@
 * Detailed Pages
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
-  * [Using an ammo filter][filter]
+  * [Using an attachment filter][filter]
   * [Playing sounds][sound]
   * [Generating random values][random_range]
   * [Using conditions][conditions]
