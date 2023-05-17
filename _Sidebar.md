@@ -3,6 +3,7 @@
   * [Pack Structure][pack_file_structure]
   * [Creating Weapons][creating_weapons]
   * [Creating Ammo][creating_ammo]
+  * [Using the API][api]
 * [Templates][templates]
   * [Bow][bow_template]
   * [Crossbow][crossbow_template]
@@ -37,6 +38,7 @@
 [pack_file_structure]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#structure
 [creating_weapons]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#creating-weapons
 [creating_ammo]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#creating-ammo
+[api]: https://github.com/Floogen/Archery/wiki/Using-the-API
 
 [weapon_properties]: https://github.com/Floogen/Archery/wiki/Weapon-Properties
 [weapon_types]: https://github.com/Floogen/Archery/wiki/Weapon-Types
