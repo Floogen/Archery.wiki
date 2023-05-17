@@ -1186,7 +1186,7 @@ The following template uses the [Basic Arrow](https://github.com/Floogen/Archery
 
 Sprite:
 
-![](https://github.com/Floogen/Archery/tree/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Arrow/ammo.png)
+![](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Ammo/Basic%20Arrow/ammo.png)
 
 Template:
 ```jsonc
