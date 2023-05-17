@@ -3,6 +3,11 @@
   * [Pack Structure][pack_file_structure]
   * [Creating Weapons][creating_weapons]
   * [Creating Ammo][creating_ammo]
+* [Templates][templates]
+  * [Bow][bow_template]
+  * [Crossbow][crossbow_template]
+  * [Arrow][arrow_template]
+  * [Bolt][bolt_template]
 * Weapons
   * [Properties][weapon_properties]
   * [Types][weapon_types]
@@ -27,11 +32,6 @@
   * [Generating random values][random_range]
   * [Using conditions][conditions]
   * [Working with collisions][collision]
-* [Templates][templates]
-  * [Bow][bow_template]
-  * [Crossbow][crossbow_template]
-  * [Arrow][arrow_template]
-  * [Bolt][bolt_template]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
 [pack_file_structure]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#structure
