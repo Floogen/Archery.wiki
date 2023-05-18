@@ -13,7 +13,7 @@ Property | Required | Description | Default
 `Arguments` | `false` | List of arbitrary argument values. | `N/A`
 
 ### Native Special Attacks
-Archery contains a few native enchantments that are available for any content pack to use:
+Archery contains a few native special attacks that are available for any content pack to use:
 Display Name | ID | Weapon Type | Arguments | Description 
 ------------ | ------------- | ------------- | ------------- | -------------
 `Snapshot` | `PeacefulEnd.Archery/Snapshot` | `Bow` | `None` | Fires two arrows in quick succession..
