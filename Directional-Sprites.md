@@ -21,7 +21,7 @@ Property | Required | Description | Default
 `Offset` | `false` | The amount to offset the sprite by in pixels. | `0 0`
 `FlipHorizontally` | `false` | If true, the sprite will be flipped horizontally. | `false`
 `FlipVertically` | `false` | If true, the sprite will be flipped vertically. | `false`
-`DisableRotation` | `false` | If true, the sprite will not be rotated when the player's arms are moving while facing left or right. | `false`
+`DisableRotation` | `false` | If true, the sprite will not be rotated when the player's arms are moving while facing left or right.<br/>Only usable when charging or aiming the weapon. | `false`
 
 
 ### Weapon Sprites
