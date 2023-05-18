@@ -5,6 +5,7 @@ Property |  | Description | Default
 `Name` | **Required** | Internal name of the item. Must be unique by type within the content pack. | `N/A`
 `Description` | Optional | The description shown upon hovering over the item. Supports translations. | `N/A`
 `Icon` | **Required** | The icon settings to use when drawing the item in the menu.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sprites). | `N/A`
+`ConditionalIcons` | Optional | A list of conditional sprites when drawing the item in the menu.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Conditional-Sprites). | `N/A`
 `DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
 `ProjectileSprite` | **Required** | The sprite to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sprites). | `N/A`
 `ConditionalProjectileSprites` | Optional | A list of conditional sprites to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Conditional-Sprites). | `N/A`
