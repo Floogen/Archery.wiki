@@ -18,7 +18,7 @@ Property |  | Description | Default
 `Explosion` | Optional | The settings used to create an explosion upon impact of the projectile.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Explosion-Property). | `N/A`
 `ImpactSound` | Optional | The sound settings to be used upon impact of the projectile.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
 `Light` | Optional | The settings used to create a light after the projectile is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Light-Property). | `N/A`
-`BounceCountRange` | Optional | The range of times that the projectile will bounces upon impacting a barrier.<br/>Uses the [random range](https://github.com/Floogen/Archery/wiki/Random-Function#range) property. | `N/A`
+`BounceCountRange` | Optional | The range of times that the projectile will bounces upon impacting a barrier.<br/>Uses the [random range](https://github.com/Floogen/Archery/wiki/Random-Function#randomrange) property. | `N/A`
 `CollisionBox` | Optional | The "box" which triggers the impact of the projectile.<br/>By default, it uses the `ProjectileSprite` width and height.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Using-Collision).  | `N/A`
 `Filter` | Optional | A list of weapon IDs to exclusively use.<br/>If the weapon is not within this list, the ammo will not be attachable.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Filter-Property). | `N/A`
 `Enchantment` | Optional | The enchantment settings to be used.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Enchantment-Property). | `N/A`
