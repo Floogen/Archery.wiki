@@ -1,4 +1,4 @@
-By default, Archery utilizes two internal sprite sheets for arms based on the [weapon's type](https://github.com/Floogen/Archery/wiki/Weapon-Types). These sprites are specifically used in the `Arms` section of [Directional Sprites](https://github.com/Floogen/Archery/wiki/Directional-Sprites).
+By default, Archery utilizes two internal sprite sheets for arms based on the [weapon's type](https://github.com/Floogen/Archery/wiki/Weapon-Types). These sprites are specifically used in the `Arms` section of [Sprites](https://github.com/Floogen/Archery/wiki/Sprites#Weapon-Sprites).
 
 This behavior can be overriden by attaching an `arms.png` in the same path as `weapon.png`. By doing so, the `Arms` section will refer to the local `arms.png` instead of the internal arm sprite files.
 
