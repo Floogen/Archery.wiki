@@ -23,9 +23,10 @@
   * [Light][light]
   * [Trail][trail]
 * Sprites
-  * [Conditional Sprites][conditional_sprites]
+  * [Sprites][sprites]
   * [Directional Sprites][directional_sprites]
   * [Projectile Sprites][projectile_sprites]
+  * [Conditional Sprites][conditional_sprites]
 * Detailed Pages
   * [Adding to a shop][shop]
   * [Creating a recipe][recipe]
@@ -64,6 +65,7 @@
 [special_attack]: https://github.com/Floogen/Archery/wiki/Special-Attack-Property
 [game_state_queries]: https://github.com/Floogen/Archery/wiki/Game-State-Queries
 
+[sprites]: https://github.com/Floogen/Archery/wiki/Sprites
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
 [conditional_sprites]: https://github.com/Floogen/Archery/wiki/Conditional-Sprites
