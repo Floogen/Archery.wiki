@@ -1,5 +1,4 @@
-# What does the API do?
-The API allows mod authors to hook into different events (such as `OnWeaponFired`), register enchantments / special attacks and more.
+Archery's API allows mod authors to hook into different events (such as `OnWeaponFired`), register enchantments / special attacks and more.
 
 The API also contains other endpoints for managing projectiles and other properties.
 
