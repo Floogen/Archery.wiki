@@ -1,6 +1,7 @@
 Conditional sprites are [Sprites](https://github.com/Floogen/Archery/wiki/Sprites) that utilize [Conditions](https://github.com/Floogen/Archery/wiki/Conditions-Property) via their `Conditions` property. Utilizing this property allows for animated textures and custom sprite behavior.
 
-For example, the [Basic Crossbow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Basic%20Crossbow/weapon.json) uses `ConditionalIcon` property to draw a different sprite after the weapon has been loaded with bolts:
+### Basic Example
+For a basic example, the [Basic Crossbow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Basic%20Crossbow/weapon.json) uses `ConditionalIcon` property to draw a different sprite after the weapon has been loaded with bolts:
 ```jsonc
 {
   "Type": "Crossbow",
@@ -37,6 +38,7 @@ For example, the [Basic Crossbow](https://github.com/Floogen/Archery/blob/develo
 }
 ```
 
+### Complex Example
 For a more complex example, the [Magic Bow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Magic%20Bow/weapon.json) animates when held after being fully charged:
 ```jsonc
 {
