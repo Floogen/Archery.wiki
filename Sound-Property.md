@@ -1,5 +1,7 @@
 `Sound` is an optional property which enables the use of vanilla or custom sound effects (the latter via other frameworks).
 
+See the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1CpDrw23peQiq-C7F2FjYOMePaYe0Rc9BwQsj3h6sjyo/edit#gid=239695361) for an incomplete list of sound names.
+
 `Sound` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
