@@ -4,9 +4,9 @@ Property |  | Description | Default
 `DisplayName` | Optional | The name to display, which supports translations<br/>If not given, the framework will use the `Name` property instead. | `N/A`
 `Name` | **Required** | Internal name of the item. Must be unique by type within the content pack. | `N/A`
 `Description` | Optional | The description shown upon hovering over the item. Supports translations. | `N/A`
-`Icon` | **Required** | The icon settings to use when drawing the item in the menu. | `N/A`
+`Icon` | **Required** | The icon settings to use when drawing the item in the menu.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sprites). | `N/A`
 `DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
-`ProjectileSprite` | **Required** | The sprite to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Projectile-Sprites). | `N/A`
+`ProjectileSprite` | **Required** | The sprite to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sprites). | `N/A`
 `ConditionalProjectileSprites` | Optional | A list of conditional sprites to draw after the ammo is fired.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Conditional-Sprites). | `N/A`
 `Damage` | **Required** | The damage to increase the bow's max hit by. | `N/A`
 `CriticalChance` | Optional | The chance that the projectile will be a critical hit.<br/>This is added to the weapon's `CriticalChance` property. | `0.0`
