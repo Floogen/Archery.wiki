@@ -13,5 +13,5 @@ Property | Required | Description | Default
 `Ingredients` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Id` | `true` | The ingredient's object ID. | `N/A`
+`Id` | `true` | The ingredient's object ID.<br/>[See here](https://stardewvalleywiki.com/Modding:Items/Object_sprites) for a list of vanilla sprites with their ID value.<br/>This supports [Json Asset](https://www.nexusmods.com/stardewvalley/mods/1720) objects. | `N/A`
 `Amount` | `true` | The required amount of the ingredient. | `N/A`
