@@ -1,4 +1,3 @@
-### Sprites
 `Sprites` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
