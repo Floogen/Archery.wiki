@@ -46,7 +46,7 @@ public void HookIntoAPI()
 }
 
 // Note: This method will be called repeatedly until it returns false
-private static bool DoEnchantment(ISpecialAttack specialAttack)
+private static bool DoEnchantment(IEnchantment enchantment)
 {
     // Return false when you are done with the special attack logic
     // Otherwise return true if you need do another loop
@@ -69,7 +69,7 @@ public void HookIntoAPI()
 }
 
 // Note: This method will be called repeatedly until it returns false
-private static bool DoSpecialAttack(IEnchantment enchantment)
+private static bool DoSpecialAttack(ISpecialAttack specialAttack)
 {
     // Return false when you are done with the enchantment logic
     // Otherwise return true if you need do another loop
