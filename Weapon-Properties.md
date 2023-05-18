@@ -7,7 +7,7 @@ Property |  | Description | Default
 `Icon` | **Required** | The icon settings to use when drawing the item in the menu. | `N/A`
 `ConditionalIcons` | Optional | A list of conditional sprites when drawing the item in the menu.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Conditional-Sprites). | `N/A`
 `DirectionalSprites` | **Required** | List of sprites by direction, which are drawn when using the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Directional-Sprites). | `N/A`
-`DamageRange` | **Required** | The min and max damage range for the bow.<br/>Uses the [random range](https://github.com/Floogen/Archery/wiki/Random-Function#range) property. | `N/A`
+`DamageRange` | **Required** | The min and max damage range for the bow.<br/>Uses the [random range](https://github.com/Floogen/Archery/wiki/Random-Function#randomrange) property. | `N/A`
 `CriticalChance` | Optional | The chance that the projectile will be a critical hit.<br/>This is added to the ammo's `CriticalChance` property. | `0.0`
 `CriticalDamageMultiplier` | Optional | The amount to increase the damage by if it is a critical hit.<br/>This is added to the ammo's `CriticalDamageMultiplier`. | `1.0`
 `ProjectileSpeed` | Optional | The velocity in which the projectile will travel at. | `1.0`
