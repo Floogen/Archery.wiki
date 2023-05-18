@@ -1,6 +1,6 @@
 Archery's API allows mod authors to hook into different events (such as `OnWeaponFired`), register enchantments / special attacks and more.
 
-The API also contains other endpoints for managing projectiles and other properties.
+The API also contains other endpoints for managing projectiles and performing other actions.
 
 ## Connecting to the API
 To utilize the API, you will need to create a SMAPI mod. Next you'll need to [download the latest version of Archery's API](https://github.com/Floogen/Archery/blob/development/Archery/Framework/Interfaces/Internal/IApi.cs) and add it to your mod folder.
