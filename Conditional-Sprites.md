@@ -39,7 +39,7 @@ For a basic example, the [Basic Crossbow](https://github.com/Floogen/Archery/blo
 ```
 
 ### Complex Example
-For a more complex example, the [Magic Bow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Magic%20Bow/weapon.json) animates when held after being fully charged:
+For a more complex example, the [Magic Bow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Magic%20Bow/weapon.json) uses `Conditions` in its [Directional Sprites](https://github.com/Floogen/Archery/wiki/Directional-Sprites). Specifically, it animates when held after being fully charged:
 ```jsonc
 {
   "Type": "Bow",
