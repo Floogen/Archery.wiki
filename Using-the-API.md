@@ -4,7 +4,7 @@ The API allows mod authors to hook into different events (such as `OnWeaponFired
 The API also contains other endpoints for managing projectiles and other properties.
 
 ## Connecting to the API
-To utilize [Archery's API](https://github.com/Floogen/Archery/blob/development/Archery/Framework/Interfaces/Internal/IApi.cs), you will need to create a SMAPI mod. Next you'll need to [download the latest version](https://github.com/Floogen/Archery/blob/development/Archery/Archery.csproj#L3) of Archery and add it to your mod folder.
+To utilize the API, you will need to create a SMAPI mod. Next you'll need to [download the latest version of Archery's API](https://github.com/Floogen/Archery/blob/development/Archery/Framework/Interfaces/Internal/IApi.cs) and add it to your mod folder.
 
 You can more details on [Stardew Valley's wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
 
