@@ -11,9 +11,9 @@ Property | Required | Description | Default
 
 ### Native Enchantments
 Archery contains a few native enchantments that are available for any content pack to use:
-Display Name | ID | Trigger Type | Description 
------------- | ------------- | ------------- | -------------
-`Drain` | `PeacefulEnd.Archery/Drain` | `OnImpact` | Restores 10% of the damage done as stamina.
-`Seeker` | `PeacefulEnd.Archery/Seeker` | `OnFire` | Faintly moves toward enemies.
-`Shock` | `PeacefulEnd.Archery/Shock` | `OnImpact` | Briefly stuns enemies upon impact.
-`Vampiric` | `PeacefulEnd.Archery/Vampiric` | `OnImpact` | Restores 10% of the damage done as health.
+Display Name | ID | Trigger Type | Arguments | Description 
+------------ | ------------- | ------------- | ------------- | -------------
+`Drain` | `PeacefulEnd.Archery/Drain` | `OnImpact` | `[]` | Restores 10% of the damage done as stamina.
+`Seeker` | `PeacefulEnd.Archery/Seeker` | `OnFire` | `[]` | Faintly moves toward enemies.
+`Shock` | `PeacefulEnd.Archery/Shock` | `OnImpact` | `[]` | Briefly stuns enemies upon impact.
+`Vampiric` | `PeacefulEnd.Archery/Vampiric` | `OnImpact` | `[]` | Restores 10% of the damage done as health.
