@@ -6,9 +6,9 @@ If a frame's condition(s) fails to pass, then the frame will be skipped.
 
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Name` | `true` | The logical condition to check against<br/>[See the section below for more details.](https://github.com/Floogen/Archery/wiki/Conditions-Properties#conditions-list) | `N/A`
+`Name` | `true` | The logical condition to check against<br/>[See the section below for more details.](https://github.com/Floogen/Archery/wiki/Conditions-Property#conditions-list) | `N/A`
 `Value` | `true` | The value to check against, based on `Name`.<br/>This can utilize the [random function](https://github.com/Floogen/Archery/wiki/Random-Function). | `N/A`
-`Operator` | `false` | Accepts a [comparison operator](https://github.com/Floogen/Archery/wiki/Conditions-Properties/#comparison-operators), which allows for comparisons against the `Value` property. | `N/A`
+`Operator` | `false` | Accepts a [comparison operator](https://github.com/Floogen/Archery/wiki/Conditions-Property/#comparison-operators), which allows for comparisons against the `Value` property. | `N/A`
 `Inverse` | `false` | If `true`, the condition's expected value will be reversed. | `false`
 `Independent` | `false` | If `false`, this condition will require all other conditions to be `true`.<br/><br/>If `true`, this condition will return `true` so long as it evaluates as `true`, regardless of the other conditions | `false`
 
