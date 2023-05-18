@@ -9,6 +9,7 @@ Property | Required | Description | Default
 `UnlockCondition` | `false` | The [game state query](https://github.com/Floogen/Archery/wiki/Game-State-Queries) which determines if the recipe is unlocked.<br/>Leave blank for the player to immediately know the recipe. | `N/A`
 
 
+
 `Ingredients` has the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
