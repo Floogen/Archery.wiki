@@ -58,7 +58,7 @@
 [enchantment]: https://github.com/Floogen/Archery/wiki/Enchantment-Property
 [explosion]: https://github.com/Floogen/Archery/wiki/Explosion-Property
 [sound]: https://github.com/Floogen/Archery/wiki/Sound-Property
-[random_range]: https://github.com/Floogen/Archery/wiki/Random-Range
+[random_range]: https://github.com/Floogen/Archery/wiki/Random-Function
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 [collision]: https://github.com/Floogen/Archery/wiki/Using-CollisionBox
 [special_attack]: https://github.com/Floogen/Archery/wiki/Special-Attack-Property
