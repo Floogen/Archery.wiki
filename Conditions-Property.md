@@ -20,6 +20,7 @@ Name | Description | Expected Value | Example Value
 `IsUsingSpecificArrow` | Checks against the current ammo's ID. | `bool` | `true`
 `IsLoaded` | Whether or not the weapon currently has ammo loaded, regardless of what is attached to it.<br/>Only applicable to `WeaponType.Crossbow`. | `bool` | `true`
 `FrameDuration` | The amount of milliseconds elapsed for this frame. | `float` | `1000`
+`GameStateQuery` | The [game state query](https://github.com/Floogen/Archery/wiki/Game-State-Queries) to check against. | `string` | `N/A`
 
 &nbsp;
 # Comparison Operators
