@@ -6,7 +6,7 @@ Property | Required | Description | Default
 `Offset` | `false` | The amount to offset the sprite by in pixels. | `0 0`
 `FlipHorizontally` | `false` | If true, the sprite will be flipped horizontally. | `false`
 `FlipVertically` | `false` | If true, the sprite will be flipped vertically. | `false`
-`Conditions` | `false` | List of [Conditions](https://github.com/Floogen/Archery/wiki/Conditions-Property) to check against.<br/>If all the conditions are valid, then the frame will be used. | `N/A`
+`Conditions` | `false` | List of [Conditions](https://github.com/Floogen/Archery/wiki/Conditions-Property) to check against.<br/>If all the conditions are valid, then the frame will be used.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Conditional-Sprites). | `N/A`
 
 
 ### Weapon Sprites
