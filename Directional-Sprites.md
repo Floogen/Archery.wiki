@@ -28,6 +28,6 @@ Property | Required | Description | Default
 Weapons have additional properties, on top of the ones specified in `Sprites`:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Arms` | `false` | The rectangle to use as the arm's sprite from `weapon.png`.<br/>If a [custom arm](https://github.com/Floogen/Archery/wiki/Custom-Player-Arms) tilesheet is given, it will be used instead of the framework's default tilesheet. | `N/A`
+`Arms` | `false` | The rectangle to use as the arm's sprite from `weapon.png`.<br/>If a [custom arm](https://github.com/Floogen/Archery/wiki/Custom-Player-Arms) tilesheet is given, it will be used instead of the default tilesheet. | `N/A`
 `HideAmmo` | `false` | If true, the ammo will not be drawn while holding the weapon. | `false`
 `AmmoOffset` | `false` | The amount to offset the ammo sprite by in pixels. | `0 0`
