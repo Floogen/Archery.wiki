@@ -16,7 +16,7 @@ using Archery.Framework.Interfaces.Internal;
 
 public void HookIntoAPI()
 {
-    var api = Helper.ModRegistry.GetApi<IApi>(this.ModManifest.UniqueID);
+    var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
     api.OnWeaponFired += OnWeaponFired;
 }
 
@@ -33,6 +33,47 @@ private void OnWeaponFired(object sender, IApi.WeaponFiredEventArgs e)
 ```
 
 ### Registering Enchantments
+[Enchantments](https://github.com/Floogen/Archery/wiki/Enchantment-Property) are an ammo-only property that enables custom behavior when the projectile is fired or impacts a monster.
 
+To register a special attack, use the `RegisterEnchantment` endpoint as shown below:
+```csharp
+using Archery.Framework.Interfaces.Internal;
+
+public void HookIntoAPI()
+{
+    var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
+    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, () => "Display Name", () => "Description.", DoEnchantment);                    
+}
+
+// Note: This method will be called repeatedly until it returns false
+private static bool DoEnchantment(ISpecialAttack specialAttack)
+{
+    // Return false when you are done with the special attack logic
+    // Otherwise return true if you need do another loop
+}
+```
+
+To use the enchantment with a content pack, simply pass the enchantment's ID (`YourModsUniqueId/EnchantmentName`) to the `Enchantment.Id` property.
 
 ### Registering Special Attacks
+[Special Attacks](https://github.com/Floogen/Archery/wiki/Special-Attack-Property) are a weapon-only property that enables custom behavior when the weapon is right-clicked.
+
+To register a special attack, use the `RegisterSpecialAttack` endpoint as shown below:
+```csharp
+using Archery.Framework.Interfaces.Internal;
+
+public void HookIntoAPI()
+{
+    var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
+    api.RegisterSpecialAttack(Archery.manifest, "SpecialAttackName", WeaponType.Bow, () => "Display Name", () => "Description.", () => 3000, DoSpecialAttack);            
+}
+
+// Note: This method will be called repeatedly until it returns false
+private static bool DoSpecialAttack(IEnchantment enchantment)
+{
+    // Return false when you are done with the enchantment logic
+    // Otherwise return true if you need do another loop
+}
+```
+
+To use the special attack with a content pack, simply pass the special attack's ID (`YourModsUniqueId/SpecialAttackName`) to the `SpecialAttack.Id` property.
