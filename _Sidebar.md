@@ -33,6 +33,7 @@
   * [Playing sounds][sound]
   * [Generating random values][random_range]
   * [Using conditions][conditions]
+  * [Using game state queries][game_state_queries]
   * [Working with collisions][collision]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
@@ -61,6 +62,7 @@
 [conditions]: https://github.com/Floogen/Archery/wiki/Conditions-Property
 [collision]: https://github.com/Floogen/Archery/wiki/Using-CollisionBox
 [special_attack]: https://github.com/Floogen/Archery/wiki/Special-Attack-Property
+[game_state_queries]: https://github.com/Floogen/Archery/wiki/Game-State-Queries
 
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
 [projectile_sprites]: https://github.com/Floogen/Archery/wiki/Projectile-Sprites
