@@ -16,10 +16,10 @@ Property | Required | Description | Default
 ### Conditions List
 Name | Description | Expected Value | Example Value
 ------------ | ------------- | ------------- | -------------
-`CurrentChargingPercentage` | TBF. | `float` | `0.5`
-`IsUsingSpecificArrow` | TBF. | `bool` | `true`
-`IsLoaded` | TBF. | `bool` | `true`
-`FrameDuration` | TBF. | `float` | `1000`
+`CurrentChargingPercentage` | The current percentage when "charging" the weapon (i.e. pulling back the bow string).<br/>This value will always be `1.0` when fully charged. | `float` | `0.5`
+`IsUsingSpecificArrow` | Checks against the current ammo's ID. | `bool` | `true`
+`IsLoaded` | Whether or not the weapon currently has ammo loaded, regardless of what is attached to it.<br/>Only applicable to `WeaponType.Crossbow`. | `bool` | `true`
+`FrameDuration` | The amount of milliseconds elapsed for this frame. | `float` | `1000`
 
 &nbsp;
 # Comparison Operators
