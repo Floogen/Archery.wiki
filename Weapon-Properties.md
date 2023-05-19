@@ -14,7 +14,7 @@ Property |  | Description | Default
 `Knockback` | Optional | Determines how much to push a monster back after being impacted with the projectile. | `1.0`
 `ChargeTimeRequiredMilliseconds` | Optional | The amount of milliseconds it takes for the weapon to be ready to fire. | `1000`
 `ConsumeAmmoChance` | Optional | The chance that the ammo will be consumed after firing the weapon. | `1.0`
-`AmmoCountOnReload` | Optional | The amount of ammo to refill after charging.<br/>Only usable with `WeaponType.Crossbow`. | `1.0`
+`MagazineSize` | Optional | The amount of ammo to refill after charging.<br/>Only usable with `WeaponType.Crossbow`. | `1.0`
 `InternalAmmoId` | Optional | The full ID of the ammo to use internally. This prevents the user from attaching other ammo to the weapon.<br/>Internal ammo never runs out.<br/>See the [Magic Bow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Magic%20Bow/weapon.json) for an example. | `N/A`
 `StartChargingSound` | Optional | The sound settings to be used upon starting to charge.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
 `FinishChargingSound` | Optional | The sound settings to be used upon fully charging the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
