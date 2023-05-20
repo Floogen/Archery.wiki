@@ -5,7 +5,7 @@ See the [fan-maintained sound ID bank](https://docs.google.com/spreadsheets/d/1C
 `Sound` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Name` | `yes` | The NPC's shop to add the item to.<br/>This must be given if `Context` is not populated. | `N/A`
+`Name` | `true` | The NPC's shop to add the item to.<br/>This must be given if `Context` is not populated. | `N/A`
 `Pitch` | `false` | The amount to pitch the sound by. | `N/A`
 `PitchRandomness` | `false` | The range to offset `Pitch` by.<br/>Uses the [random range](https://github.com/Floogen/Archery/wiki/Random-Function#randomrange) property. | `N/A`
 `Volume` | `false` | The max volume percentage of the sound. | `1.0`
