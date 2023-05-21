@@ -44,7 +44,7 @@ public void HookIntoAPI()
     var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
 
     // Note: The arguments parameter refers to IEnchantment.Arguments, which is an arbitrary list of objects content pack makers can pass over
-    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, (arguments) => "Display Name", (arguments) => GetDescription, DoEnchantment);                    
+    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, (arguments) => "Display Name", GetDescription, DoEnchantment);                    
 }
 
 // Note: This method will be called repeatedly until it returns false
