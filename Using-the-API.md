@@ -44,7 +44,7 @@ public void HookIntoAPI()
     var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
 
     // Note: The arguments parameter refers to IEnchantment.Arguments, which is an arbitrary list of objects content pack makers can pass over
-    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, (arguments) => "Display Name", (arguments) => "Description.", DoEnchantment);                    
+    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, (arguments) => "Display Name", (arguments) => GetDescription, DoEnchantment);                    
 }
 
 // Note: This method will be called repeatedly until it returns false
@@ -52,6 +52,25 @@ private static bool DoEnchantment(IEnchantment enchantment)
 {
     // Return false when you are done with the special attack logic
     // Otherwise return true if you need do another loop
+}
+
+private static string GetDescription(List<object> arguments)
+{
+    int targetValue = 5;
+    if (arguments.Count > 0)
+    {
+        try
+        {
+            targetValue = (int)arguments[0];
+        }
+        catch (Exception ex)
+        {
+            Monitor.LogOnce($"Failed to process first argument for ExampleMod/ExampleAuthor/EnchantmentName! See the log for details.", StardewModdingAPI.LogLevel.Error);
+            Monitor.LogOnce($"Failed to process first argument for ExampleMod/ExampleAuthor/EnchantmentName:\n{ex}", StardewModdingAPI.LogLevel.Trace);
+        }
+    }
+
+    return $"Example description with content pack maker argument {targetValue}.";
 }
 ```
 
