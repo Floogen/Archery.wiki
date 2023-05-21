@@ -42,7 +42,9 @@ using Archery.Framework.Interfaces.Internal;
 public void HookIntoAPI()
 {
     var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
-    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, () => "Display Name", () => "Description.", DoEnchantment);                    
+
+    // Note: The arguments parameter refers to IEnchantment.Arguments, which is an arbitrary list of objects content pack makers can pass over
+    api.RegisterEnchantment(Archery.manifest, "EnchantmentName", AmmoType.Any, TriggerType.OnFire, (arguments) => "Display Name", (arguments) => "Description.", DoEnchantment);                    
 }
 
 // Note: This method will be called repeatedly until it returns false
@@ -65,7 +67,9 @@ using Archery.Framework.Interfaces.Internal;
 public void HookIntoAPI()
 {
     var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
-    api.RegisterSpecialAttack(Archery.manifest, "SpecialAttackName", WeaponType.Bow, () => "Display Name", () => "Description.", () => 3000, DoSpecialAttack);            
+
+    // Note: The arguments parameter refers to ISpecialAttack.Arguments, which is an arbitrary list of objects content pack makers can pass over
+    api.RegisterSpecialAttack(Archery.manifest, "SpecialAttackName", WeaponType.Bow, (arguments) => "Display Name", (arguments) => "Description.", () => 3000, DoSpecialAttack);            
 }
 
 // Note: This method will be called repeatedly until it returns false
