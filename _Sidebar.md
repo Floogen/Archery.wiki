@@ -22,6 +22,7 @@
   * [Explosion][explosion]
   * [Light][light]
   * [Trail][trail]
+  * [Weighted Internal Ammo][weighted_internal_ammo]
 * Sprites
   * [Sprites][sprites]
   * [Directional Sprites][directional_sprites]
@@ -63,6 +64,7 @@
 [collision]: https://github.com/Floogen/Archery/wiki/Using-CollisionBox
 [special_attack]: https://github.com/Floogen/Archery/wiki/Special-Attack-Property
 [game_state_queries]: https://github.com/Floogen/Archery/wiki/Game-State-Queries
+[weighted_internal_ammo]: https://github.com/Floogen/Archery/wiki/Weighted-Ammo-Selections
 
 [sprites]: https://github.com/Floogen/Archery/wiki/Sprites
 [directional_sprites]: https://github.com/Floogen/Archery/wiki/Directional-Sprites
