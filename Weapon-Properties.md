@@ -18,6 +18,7 @@ Property |  | Description | Default
 `CanAutoFire` | Optional | If true, the weapon will automatically fire when holding down the tool button. | `false`
 `AutoFireRateMilliseconds` | Optional | The amount of milliseconds between each automatic shot.<br/>Requires `CanAutoFire` to be true. | `300.0`
 `InternalAmmoId` | Optional | The full ID of the ammo to use internally. This prevents the user from attaching other ammo to the weapon.<br/>Internal ammo never runs out.<br/>See the [Magic Bow](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack/Weapons/Magic%20Bow/weapon.json) for an example. | `N/A`
+`WeightedInternalAmmoIds` | Optional | A list of weighted ammo IDs that will be randomly selected from.<br/>If `InternalAmmoId` is given, then this property will be ignored.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Weighted-Ammo-Selections). | `N/A`
 `StartChargingSound` | Optional | The sound settings to be used upon starting to charge.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
 `FinishChargingSound` | Optional | The sound settings to be used upon fully charging the weapon.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
 `FiringSound` | Optional | The sound settings to be used upon firing.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Sound-Property). | `N/A`
