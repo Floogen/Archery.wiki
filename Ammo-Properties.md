@@ -14,6 +14,7 @@ Property |  | Description | Default
 `CriticalDamageMultiplier` | Optional | The amount to increase the damage by if it is a critical hit.<br/>This is added to the weapon's `CriticalDamageMultiplier`. | `1.0`
 `BreakChance` | Optional | The chance that the projectile will break upon impact with a monster.<br/>If the projectile does not break, it will drop its item form on the ground. | `1.0`
 `MaxTravelDistance` | Optional | The max distance in pixels that the projectile will travel.<br/>Using `-1` will make the projectile fly until it impacts a barrier or monster. | `-1`
+`RotationVelocity` | Optional | The speed at which the projectile will rotate once fired. | `0.0`
 `Debris` | Optional | The settings used to create debris upon impact of the projectile.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Debris-Property). | `N/A`
 `Trail` | Optional | The settings used to create a trail of particles that follow the projectile.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Trail-Property). | `N/A`
 `Explosion` | Optional | The settings used to create an explosion upon impact of the projectile.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Explosion-Property). | `N/A`
