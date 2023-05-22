@@ -11,6 +11,7 @@ Property |  | Description | Default
 `CriticalChance` | Optional | The chance that the projectile will be a critical hit.<br/>This is added to the ammo's `CriticalChance` property. | `0.0`
 `CriticalDamageMultiplier` | Optional | The amount to increase the damage by if it is a critical hit.<br/>This is added to the ammo's `CriticalDamageMultiplier`. | `1.0`
 `ProjectileSpeed` | Optional | The velocity in which the projectile will travel at. | `1.0`
+`ProjectileOrigins` | Optional | A list of directional offsets for the projectile's origin.<br/>[See this page for details](https://github.com/Floogen/Archery/wiki/Projectile-Origin-Offsets) | `N/A`
 `Knockback` | Optional | Determines how much to push a monster back after being impacted with the projectile. | `1.0`
 `ChargeTimeRequiredMilliseconds` | Optional | The amount of milliseconds it takes for the weapon to be ready to fire. | `1000`
 `ConsumeAmmoChance` | Optional | The chance that the ammo will be consumed after firing the weapon. | `1.0`
