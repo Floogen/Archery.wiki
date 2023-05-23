@@ -36,12 +36,16 @@
   * [Using conditions][conditions]
   * [Using game state queries][game_state_queries]
   * [Working with collisions][collision]
+* Debugging
+  * [Commands][commands]
 
 [content_pack]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack
 [pack_file_structure]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#structure
 [creating_weapons]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#creating-weapons
 [creating_ammo]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#creating-ammo
 [api]: https://github.com/Floogen/Archery/wiki/Using-the-API
+
+[commands]: https://github.com/Floogen/Archery/wiki/SMAPI-Commands
 
 [weapon_properties]: https://github.com/Floogen/Archery/wiki/Weapon-Properties
 [weapon_types]: https://github.com/Floogen/Archery/wiki/Weapon-Types
