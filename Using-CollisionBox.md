@@ -3,7 +3,7 @@
 By default, Archery will configure the `CollisionBox` according to the `ProjectileSprite` property's width and height.
 
 &nbsp;
-**TIP:** Content pack developers can use the `F2` key to enable ammo hitbox visualization.
+**Tip:** Content pack developers can use the `F2` key to enable ammo hitbox visualization.
 
 
 ### Testing Recommendations
