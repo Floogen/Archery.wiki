@@ -8,7 +8,7 @@ This is useful to apply changes to a content pack and see how they reflect in-ga
 ### Debugging
 Using the `archery_arena` command will warp the player to a custom map. The map contains a chest with all Archery content pack assets, making it easy to find and test weapons, ammo and recipes.
 
-If the [Target Dummies](https://www.nexusmods.com/stardewvalley/mods/16769) mod is installed, target dummies will appear within the arena.
+If the [Combat Dummies](https://www.nexusmods.com/stardewvalley/mods/16769) mod is installed, target dummies will appear within the arena.
 
 ### Finding an ID
 Using the `archery_list_ids` command will display all loaded weapons and ammo ids.
