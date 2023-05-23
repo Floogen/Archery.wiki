@@ -1,5 +1,8 @@
 `Recipe` is an optional property which allows weapons and ammo to be created via recipes. Recipes can be locked behind requirements using [Game State Queries](https://github.com/Floogen/Archery/wiki/Game-State-Queries) via the `UnlockCondition` property.
 
+&nbsp;
+**Note:** Custom ammo and weapons are not currently usable as ingredients for other recipes.
+
 `Recipe` have the following properties:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
