@@ -88,7 +88,7 @@ public void HookIntoAPI()
     var api = Helper.ModRegistry.GetApi<IApi>("PeacefulEnd.Archery");
 
     // Note: The arguments parameter refers to ISpecialAttack.Arguments, which is an arbitrary list of objects content pack makers can pass over
-    api.RegisterSpecialAttack(Archery.manifest, "SpecialAttackName", WeaponType.Bow, (arguments) => "Display Name", (arguments) => "Description.", () => 3000, DoSpecialAttack);            
+    api.RegisterSpecialAttack(Archery.manifest, "SpecialAttackName", WeaponType.Bow, (arguments) => "Display Name", (arguments) => "Description.", (arguments) => 3000, DoSpecialAttack);            
 }
 
 // Note: This method will be called repeatedly until it returns false
