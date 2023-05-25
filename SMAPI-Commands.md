@@ -1,7 +1,7 @@
 Listed below are all the SMAPI commands provided by Archery. These commands can be typed into the SMAPI console to provide helpful debugging functions.
 
 ### Reloading
-Using the `archery_reload` command will reload all Archeryh content packs and apply the changes while in-game. 
+Using the `archery_reload` command will reload all Archery content packs and apply the changes while in-game. 
 
 This is useful to apply changes to a content pack and see how they reflect in-game, without having to reload the game itself.
 
