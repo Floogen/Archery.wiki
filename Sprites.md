@@ -13,7 +13,7 @@ Property | Required | Description | Default
 Weapons have additional properties when using [Directional Sprites](https://github.com/Floogen/Archery/wiki/Directional-Sprites), on top of the ones specified in `Sprites`:
 Property | Required | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Arms` | `false` | The sprite to use as the arm from `weapon.png`.<br/>If a [custom arm](https://github.com/Floogen/Archery/wiki/Custom-Player-Arms) tilesheet is given, it will be used instead of the default tilesheet. | `N/A`
+`Arms` | `false` | The `Sprite` to use as the arm from `weapon.png`.<br/>If a [custom arm](https://github.com/Floogen/Archery/wiki/Custom-Player-Arms) tilesheet is given, it will be used instead of the default tilesheet. | `N/A`
 `HideAmmo` | `false` | If true, the ammo will not be drawn while holding the weapon. | `false`
 `AmmoOffset` | `false` | The amount to offset the ammo sprite by in pixels. | `0 0`
 `DisableRotation` | `false` | If true, the sprite will not be rotated when the player's arms are moving while facing left or right.<br/>Only usable when charging or aiming the weapon. | `false`
