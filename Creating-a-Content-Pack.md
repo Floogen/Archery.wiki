@@ -353,6 +353,6 @@ See the [example pack](https://github.com/Floogen/Archery/blob/development/Arche
 # Next Step
 If you're looking for examples, see the [example pack](https://github.com/Floogen/Archery/blob/development/Archery/Examples/%5BArchery%5D%20Example%20Pack).
 
-See this page for a [full list of weapon properties](https://github.com/Floogen/SolidFoundations/wiki/Weapon-Properties).
+See this page for a [full list of weapon properties](https://github.com/Floogen/Archery/wiki/Weapon-Properties).
 
-See this page for a [full list of ammo properties](https://github.com/Floogen/SolidFoundations/wiki/Ammo-Properties).
+See this page for a [full list of ammo properties](https://github.com/Floogen/Archery/wiki/Ammo-Properties).
