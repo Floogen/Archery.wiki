@@ -16,5 +16,5 @@ Property | Required | Description | Default
 Archery contains a few native special attacks that are available for any content pack to use:
 Display Name | ID | Weapon Type | Arguments | Description 
 ------------ | ------------- | ------------- | ------------- | -------------
-`Snapshot` | `PeacefulEnd.Archery/Snapshot` | `Bow` | `None` | Fires two arrows in quick succession..
+`Snapshot` | `PeacefulEnd.Archery/Snapshot` | `Bow` | `None` | Fires two arrows in quick succession.
 `Snipe` | `PeacefulEnd.Archery/Snipe` | `Any` | `Critical Hit Chance`, `Cooldown In Milliseconds` | Instantly fires a projectile with increased speed. Guaranteed to critical hit.
