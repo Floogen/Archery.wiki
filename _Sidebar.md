@@ -4,7 +4,7 @@
   * [Creating Weapons][creating_weapons]
   * [Creating Ammo][creating_ammo]
   * [Using the API][api]
-  * [Using Translations][translations]
+  * [Adding Translations][translations]
 * [Templates][templates]
   * [Bow][bow_template]
   * [Crossbow][crossbow_template]
