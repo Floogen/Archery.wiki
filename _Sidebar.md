@@ -4,6 +4,7 @@
   * [Creating Weapons][creating_weapons]
   * [Creating Ammo][creating_ammo]
   * [Using the API][api]
+  * [Using Translations][translations]
 * [Templates][templates]
   * [Bow][bow_template]
   * [Crossbow][crossbow_template]
@@ -44,6 +45,7 @@
 [creating_weapons]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#creating-weapons
 [creating_ammo]: https://github.com/Floogen/Archery/wiki/Creating-a-Content-Pack#creating-ammo
 [api]: https://github.com/Floogen/Archery/wiki/Using-the-API
+[translations]: https://github.com/Floogen/Archery/wiki/Adding-Translations
 
 [commands]: https://github.com/Floogen/Archery/wiki/SMAPI-Commands
 
